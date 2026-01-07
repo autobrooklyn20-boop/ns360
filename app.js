@@ -1,4 +1,4 @@
-// SecurePath Landing Page JavaScript
+// NS360 Landing Page JavaScript
 document.addEventListener('DOMContentLoaded', function() {
     // Smooth scrolling for navigation links
     initSmoothScrolling();
@@ -190,7 +190,7 @@ function optimizePhoneDisplay() {
     phoneLinks.forEach(link => {
         // Add ARIA labels for accessibility
         if (!link.getAttribute('aria-label')) {
-            link.setAttribute('aria-label', 'Call SecurePath at ' + link.textContent.trim());
+            link.setAttribute('aria-label', 'Call NS360 at ' + link.textContent.trim());
         }
         
         // Add visual feedback on interaction
@@ -347,11 +347,10 @@ window.addEventListener('error', function(e) {
 });
 
 // Export functions for potential external use
-window.SecurePathLanding = {
+window.NS360Landing = {
     toggleFaq,
     toggleFaqItem,
     trackEvent,
     initScrollAnimations,
     initLazyLoading
 };
-Asset 3 of 4
